@@ -1,0 +1,36 @@
+.jumbotron{
+    display: flex;
+    justify-content: space-between;
+    padding: 70px;
+    background-color: black;
+    color: white;
+}
+.actors{
+    width: 390px;
+}
+.jumbotron-left{
+    color: white;
+}
+.jumbotron-links{
+    display: flex;
+    padding: 0px;
+    gap: 8px;
+   
+}
+.jumbotron-links li {
+    list-style: none;
+    display: flex;
+    
+}
+.jumbotron-links a{
+  text-decoration: none;
+  color: white;
+  gap: 1px;
+}
+.jumbotron-links li:last-child a{
+  background-color: #007070;
+  padding: 5px;
+  border-radius: 4px;
+  text-decoration: none;
+  color:  white; 
+}
